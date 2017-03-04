@@ -1,1 +1,1 @@
-[a relative link](patch/list.md)Patch List
+[Patch List](patch/index.htm)
