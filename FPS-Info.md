@@ -2,9 +2,8 @@ The FPS Info is showed in left-top corner of screen.
 
 Like:
 
-59.8(9 draws)
-
-126MB(96.5MB) 712MB
+<pre>59.8(9 draws)
+126MB(96.5MB) 712MB</pre>
 
 * What does it mean?
 
